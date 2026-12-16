@@ -1,0 +1,1 @@
+"have fun with reading this ;)"import ctypes; kernel32 = ctypes.windll.kernel32; mutex = kernel32.CreateMutexW(None, True, "ROBLOX_singletonMutex"); event = kernel32.CreateEventW(None, True, False, "ROBLOX_singletonEvent");input("Open your roblox clients now.\nPress Enter to exit."); kernel32.CloseHandle(mutex) if mutex else None; kernel32.CloseHandle(event) if event else None
