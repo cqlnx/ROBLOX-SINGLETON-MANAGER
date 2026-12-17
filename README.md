@@ -102,7 +102,15 @@ No minimum Python 3 minor version has been tested for this README, so none is cl
 - Standard user privileges are expected to be sufficient.
 - Administrator privileges are not required and are not recommended. See section 13.
 
-### 4.4 Hardware
+### 4.4 Input Device
+
+A keyboard capable of producing the Enter key (see section 9, step 6).
+
+The script ends when `input()` receives a complete line, and a line is complete when Enter is pressed. A keyboard without a functioning Enter key will still run the program, but will not be able to end it gracefully. The window can still be closed with the mouse, and Windows will release the handles for you (see section 6.6), so this is an inconvenience and not a catastrophe.
+
+An on-screen keyboard also satisfies this requirement. No further input devices are required. The mouse is optional and is mentioned only for the window-closing contingency above.
+
+### 4.5 Hardware
 
 A computer.
 
